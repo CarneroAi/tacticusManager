@@ -1,0 +1,4 @@
+data/state.json
+data/*.log
+data/*.pid
+__pycache__/
